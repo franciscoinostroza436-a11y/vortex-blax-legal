@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Política de Privacidad · Vortex Blax</title>
+<meta name="description" content="Política de privacidad de Vortex Blax, bot de Discord de economía y casino.">
+<style>
+:root{
+  --bg:#080b14; --surface:#111726; --surface-2:#0d1220; --line:#1e2638;
+  --text:#e8ecf6; --muted:#9aa3b8; --accent:#5b6cf0; --accent-soft:#8c9aff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.7;font-size:1.0625rem;-webkit-text-size-adjust:100%;
+}
+a{color:var(--accent-soft)}
+a:focus-visible{outline:2px solid var(--accent-soft);outline-offset:3px;border-radius:4px}
+header{
+  text-align:center;padding:56px 20px 48px;border-bottom:1px solid var(--line);
+  background:radial-gradient(ellipse 60% 70% at 50% 0%,rgba(91,108,240,.22),transparent 70%),linear-gradient(#0b1020,var(--bg));
+}
+.logo{
+  width:84px;height:84px;margin:0 auto 28px;border-radius:22px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#5b6cf0,#7a89f5);font-size:3rem;font-weight:700;color:#fff;
+  box-shadow:0 10px 40px rgba(91,108,240,.35);
+}
+h1{margin:0 0 10px;font-size:clamp(2rem,7vw,3rem);line-height:1.15;letter-spacing:-.02em}
+.sub{margin:0 0 24px;color:var(--muted);font-size:1.15rem}
+.updated{
+  display:inline-block;padding:10px 18px;border:1px solid var(--line);border-radius:12px;
+  background:var(--surface);color:var(--muted);font-size:.95rem;
+}
+main{max-width:760px;margin:0 auto;padding:32px 16px 72px}
+.intro{
+  margin:0 0 24px;padding:22px 24px;background:var(--surface);
+  border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:16px;
+}
+.toc{margin:0 0 40px;padding:24px 26px;background:var(--surface-2);border:1px solid var(--line);border-radius:16px}
+.toc h2{margin:0 0 14px;font-size:1.5rem}
+.toc ol{margin:0;padding:0;list-style:none}
+.toc li{margin:0}
+.toc a{display:block;padding:7px 0;text-decoration:none;color:var(--accent-soft)}
+.toc a:hover{text-decoration:underline}
+section{margin:0 0 40px}
+section h2{margin:0 0 14px;font-size:1.45rem;letter-spacing:-.01em;padding-bottom:10px;border-bottom:1px solid var(--line)}
+section h3{margin:24px 0 8px;font-size:1.1rem;color:var(--accent-soft)}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin:0 0 7px}
+code{background:var(--surface);border:1px solid var(--line);padding:1px 6px;border-radius:6px;font-size:.9em}
+.note{padding:16px 20px;background:var(--surface);border:1px solid var(--line);border-radius:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 16px;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo" aria-hidden="true">V</div>
+  <h1>Política de Privacidad</h1>
+  <p class="sub">Vortex Blax · Bot de Discord</p>
+  <div class="updated">Última actualización: 16 de diciembre de 2026</div>
+</header>
+
+<main>
+  <div class="intro">
+    Esta política explica qué datos recopila <strong>Vortex Blax</strong>, un bot de Discord de economía y casino, para qué los usamos y qué derechos tienes sobre ellos. Al usar el Bot o su panel web, aceptas esta política. Si no estás de acuerdo, deja de usarlo o pide que lo expulsen de tu servidor. El uso del Bot también está sujeto a los <a href="https://discord.com/terms">Términos de Servicio de Discord</a> y a su <a href="https://discord.com/privacy">Política de Privacidad</a>.
+  </div>
+
+  <nav class="toc" aria-label="Contenido">
+    <h2>Contenido</h2>
+    <ol>
+      <li><a href="#datos">1. Datos que recopilamos</a></li>
+      <li><a href="#uso">2. Para qué usamos los datos</a></li>
+      <li><a href="#compartir">3. Con quién se comparten los datos</a></li>
+      <li><a href="#seguridad">4. Almacenamiento y seguridad</a></li>
+      <li><a href="#conservacion">5. Conservación de los datos</a></li>
+      <li><a href="#derechos">6. Tus derechos</a></li>
+      <li><a href="#menores">7. Menores de edad</a></li>
+      <li><a href="#cambios">8. Cambios en esta política</a></li>
+      <li><a href="#contacto">9. Contacto</a></li>
+    </ol>
+  </nav>
+
+  <section id="datos">
+    <h2>1. Datos que recopilamos</h2>
+
+    <h3>1.1 Datos de usuario (economía y juego)</h3>
+    <p>Cuando usas un comando por primera vez, el Bot crea un perfil con:</p>
+    <ul>
+      <li>Tu <strong>ID de usuario de Discord</strong> y tu <strong>nombre de usuario</strong>.</li>
+      <li>Datos de juego: saldo de cartera y banco, inventario, objetos y materiales, niveles, misiones, logros, rachas, estadísticas, historial de apuestas, préstamos, loterías, torneos, negocios, bolsa, granjas, expediciones, cartas, títulos y cooldowns.</li>
+      <li>Datos sociales dentro del juego: clanes, invitaciones, alianzas, guerras de clanes, parejas y sus reglas, y socios de negocio.</li>
+      <li>Estado de moderación del juego: cárcel, escudos y roles temporales.</li>
+    </ul>
+
+    <h3>1.2 Datos de servidores</h3>
+    <ul>
+      <li><strong>ID y nombre del servidor</strong>, y la configuración que los administradores definen (ajustes del panel, roles de tienda, canales de lotería, roles de escudo, etc.).</li>
+      <li>Cada servidor tiene su <strong>propia base de datos de economía</strong>, separada de las demás.</li>
+    </ul>
+
+    <h3>1.3 Contenido de mensajes</h3>
+    <p>El Bot tiene activado el permiso de lectura de contenido de mensajes (<em>Message Content Intent</em>) únicamente para reconocer comandos con prefijo (<code>,</code>). <strong>Solo se procesan los mensajes que empiezan con el prefijo del Bot</strong>; el resto se descarta sin guardarse ni analizarse. No almacenamos conversaciones.</p>
+
+    <h3>1.4 Registros de administración y seguridad</h3>
+    <ul>
+      <li><strong>Registro de acciones administrativas:</strong> fecha, servidor, ID y nombre de quien ejecuta la acción, tipo de acción, objetivo y detalles (por ejemplo, ajustes de saldo hechos por administradores).</li>
+      <li><strong>Auditoría de configuración:</strong> fecha, ID y nombre del usuario que cambia un ajuste, y el valor anterior y nuevo.</li>
+      <li><strong>Lista negra:</strong> ID y nombre de usuarios o servidores bloqueados, motivo, quién los añadió y cuándo.</li>
+    </ul>
+
+    <h3>1.5 Panel web (dashboard)</h3>
+    <ul>
+      <li>Con <strong>Discord OAuth2</strong> solicitamos los permisos <code>identify</code> (tu identidad básica) y <code>guilds</code> (la lista de tus servidores) para comprobar en cuáles eres administrador. No accedemos a tu correo ni a tus mensajes.</li>
+      <li>Usamos <strong>cookies técnicas</strong> estrictamente necesarias (<code>dash_session</code> y <code>dash_state</code>), firmadas y marcadas como <code>HttpOnly</code>, para mantener tu sesión y proteger el inicio de sesión. No usamos cookies de publicidad ni de seguimiento.</li>
+      <li>Si el panel usa inicio de sesión con contraseña, esta solo la conoce el propietario del Bot y no se asocia a datos personales tuyos.</li>
+    </ul>
+
+    <h3>1.6 Lo que no recopilamos</h3>
+    <p>No recopilamos correos electrónicos, datos de pago, ubicación, mensajes privados, ni contenido de voz o imágenes. Las monedas del Bot (🪙) son <strong>virtuales, no tienen valor real</strong> y no se pueden comprar ni canjear por dinero.</p>
+  </section>
+
+  <section id="uso">
+    <h2>2. Para qué usamos los datos</h2>
+    <ul>
+      <li>Hacer funcionar los comandos, la economía, los juegos y las funciones sociales del Bot.</li>
+      <li>Mostrar rankings, perfiles y estadísticas dentro de cada servidor.</li>
+      <li>Aplicar la configuración de cada servidor y permitir que sus administradores la gestionen desde el panel.</li>
+      <li>Prevenir abusos, fraudes y uso indebido (lista negra y registros de auditoría).</li>
+      <li>Mantener la estabilidad del servicio mediante copias de seguridad.</li>
+    </ul>
+    <p>No vendemos, alquilamos ni compartimos tus datos con terceros con fines comerciales o publicitarios, y no los usamos para entrenar modelos de inteligencia artificial.</p>
+  </section>
+
+  <section id="compartir">
+    <h2>3. Con quién se comparten los datos</h2>
+    <ul>
+      <li><strong>Discord:</strong> el Bot funciona a través de la API de Discord, que recibe la información necesaria para operar.</li>
+      <li><strong>Otros usuarios del mismo servidor:</strong> tu nombre, saldo, ranking, clan, pareja y otras estadísticas pueden ser visibles cuando uses comandos públicos.</li>
+      <li><strong>Administradores del servidor:</strong> pueden ver y modificar la configuración y, mediante comandos de administración, ajustar datos de economía de su propio servidor.</li>
+      <li><strong>Requerimiento legal:</strong> podríamos divulgar información si una ley o una autoridad competente nos lo exige.</li>
+    </ul>
+  </section>
+
+  <section id="seguridad">
+    <h2>4. Almacenamiento y seguridad</h2>
+    <p>Los datos se guardan en bases de datos <strong>SQLite</strong> alojadas en el servidor donde se ejecuta el Bot <strong>HeavenCloud</strong>. Realizamos copias de seguridad periódicas y aplicamos medidas razonables de protección (variables de entorno para credenciales, cookies firmadas y <code>HttpOnly</code>). Ningún sistema es 100 % seguro, por lo que no podemos garantizar seguridad absoluta.</p>
+  </section>
+
+  <section id="conservacion">
+    <h2>5. Conservación de los datos</h2>
+    <ul>
+      <li>Los datos de economía se conservan mientras el Bot siga activo en el servidor correspondiente o hasta que solicites su eliminación.</li>
+      <li>Los registros de auditoría y de administración se conservan mientras sean necesarios para la seguridad y el control de abusos.</li>
+      <li>Las entradas de la lista negra se conservan hasta que se retiren.</li>
+      <li>Si el Bot es expulsado de un servidor, los datos de ese servidor pueden eliminarse a petición de sus administradores.</li>
+    </ul>
+  </section>
+
+  <section id="derechos">
+    <h2>6. Tus derechos</h2>
+    <p>Puedes solicitar en cualquier momento:</p>
+    <ul>
+      <li><strong>Acceso</strong> a los datos que tenemos sobre ti.</li>
+      <li><strong>Rectificación</strong> de datos incorrectos.</li>
+      <li><strong>Eliminación</strong> de tu perfil y datos asociados.</li>
+      <li><strong>Oposición o limitación</strong> del tratamiento.</li>
+    </ul>
+    <p>Para ejercer estos derechos, contáctanos (sección 9) indicando tu <strong>ID de usuario de Discord</strong>. Responderemos en un plazo razonable.</p>
+    <p class="note">Eliminar tu perfil supone perder tu progreso y saldo de forma irreversible. El comando <code>/resetmoney</code> solo reinicia tu saldo de cartera; no borra el resto de tus datos.</p>
+  </section>
+
+  <section id="menores">
+    <h2>7. Menores de edad</h2>
+    <p>El Bot está dirigido a usuarios que cumplan la <strong>edad mínima exigida por Discord</strong> (13 años, o la edad superior que establezca la ley de tu país). No recopilamos intencionadamente datos de menores por debajo de esa edad. Si crees que lo hemos hecho, escríbenos y eliminaremos esos datos.</p>
+  </section>
+
+  <section id="cambios">
+    <h2>8. Cambios en esta política</h2>
+    <p>Podemos actualizar esta política ocasionalmente. Publicaremos la versión vigente en esta página con su fecha de actualización. Si los cambios son importantes, intentaremos avisar a través de los canales oficiales del Bot. Seguir usando el Bot tras un cambio implica aceptar la nueva versión.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>9. Contacto</h2>
+    <p>Para cualquier duda o solicitud sobre privacidad:</p>
+    <>
+      <li><strong>Servidor de soporte en Discord </strong> https://discord.gg/dc49Q4Bqz</li>
+      <li><strong>Correo electrónico </strong> fg3526060@gmail.com </li>
+      
+  </section>
+</main>
+
+<footer>Vortex Blax · Al usar el Bot aceptas esta política.</footer>
+</body>
+</html>
